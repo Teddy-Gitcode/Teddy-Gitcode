@@ -29,15 +29,14 @@ Welcome to my GitHub profile. I'm a software developer based in Kenya, passionat
 ### 🛠️ Tech Stack
 
 **Languages & Frameworks:**
-* Python & Django
+* Python
+* Django 
 * Flutter
-* React
 * Database
-* 
 
 
 **Tools & Infrastructure:**
-* Linux (Pop!_OS)
+* Linux
 * Docker
 * Cloud VPS Hosting
 * Git & GitHub
