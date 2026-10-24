@@ -1,51 +1,72 @@
-# Hi there, I'm Teddy! 👋
+# Teddy Kipchirchir
 
-Welcome to my GitHub profile. I'm a software developer based in Kenya, passionate about building impactful technology solutions and tinkering with new frameworks.
+**I like problems that don't have obvious answers.**
 
-## 🧠 What I Do
+[![Portfolio](https://img.shields.io/badge/Portfolio-teddylan.com-111111?style=for-the-badge&logo=googlechrome&logoColor=white)](https://teddylan.com/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-teddytoo-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/teddytoo/)
 
-- 🌾 **Smart Agriculture Systems**
-  - Building scalable platforms for farmers
-  - Integrating AI for crop & animal disease detection
-  - Drone-based farm monitoring and task automation
+I'm a technical problem solver from Kenya, interested in what happens beneath the surface of software and systems.
 
-- 🤖 **Machine Learning Journey**
-  - Working toward expert-level ML understanding
-  - Focus on practical systems
+My work spans corporate IT, networking, Python engineering, and scientific computing. I've spent time working through unfamiliar codebases, troubleshooting infrastructure, and figuring out why things behave the way they do.
 
-- 🌐 **Full-Stack Development**
-  - Django for backend systems and admin workflows
-  - Flutter for cross-platform applications
-  - Firebase & cloud services for scalability
+Now I'm taking that same approach deeper into **robotics and autonomous systems**: how machines perceive their environment, plan their movement, make decisions, and operate under real-world constraints.
 
-- 🔌 **ICT & Networking**
-  - Hands-on experience with network infrastructure
-  - Switch configuration, PoE systems, and troubleshooting
-  - Field deployments and system maintenance
+I don't want to just use technology. I want to understand it well enough to build things that work.
 
 ---
 
+## What I'm exploring
 
-### 🛠️ Tech Stack
+**01 / Systems Engineering**
+Understanding how components interact, diagnosing failures, and tracing problems to their underlying causes.
 
-**Languages & Frameworks:**
-* Python
-* Django 
-* Flutter
-* Database
+**02 / Algorithms & Autonomy**
+Path planning, motion control, navigation, and the mathematics that allow autonomous systems to move intelligently.
 
+**03 / Python & Scientific Computing**
+Turning ideas into implementations, analysing behaviour, running experiments, and measuring results.
 
-**Tools & Infrastructure:**
-* Linux
-* Docker
-* Cloud VPS Hosting
-* Git & GitHub
-
-### 🚀 What I'm Building
-
-* **SnapCrop:** An innovative agri-tech app designed to make a difference.
-* **Python Utilities:** Including a custom network printer monitoring tool. 
-* **Web & Mobile Apps:** Experimenting across the stack with React, Astro, and Flutter.
+**04 / Applied AI**
+Exploring machine learning beyond model training, including inference, performance constraints, and intelligent systems that interact with the physical world.
 
 ---
-*Let's connect and build something awesome!*
+
+## Tools I work with
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![ROS 2](https://img.shields.io/badge/ROS_2-22314E?style=for-the-badge&logo=ros&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+
+---
+
+## A few things I've worked on
+
+- **SnapCrop** — Exploring machine learning applications for crop and animal disease detection.
+- **PDF-to-Excel** — Building a Python utility to turn invoice PDFs into structured spreadsheet data.
+- **IT systems & infrastructure** — Supporting enterprise systems, networking, connectivity, and technical operations in a multi-site environment.
+
+---
+
+## The direction
+
+I'm working toward robotics and autonomous systems engineering, starting with the foundations: Linux, algorithms, mathematics, simulation, and control.
+
+The goal is to build systems, measure how they behave, understand where they fail, and improve them through evidence rather than guesswork.
+
+*One problem at a time. One experiment at a time. One working implementation at a time.*
+
+---
+
+## GitHub stats
+
+![GitHub stats](https://github-readme-stats.vercel.app/api?username=Teddy-Gitcode&show_icons=true&theme=transparent&hide_border=true)
+![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Teddy-Gitcode&layout=compact&theme=transparent&hide_border=true)
+
+![GitHub streak](https://streak-stats.demolab.com?user=Teddy-Gitcode&theme=transparent&hide_border=true)
+
+---
+
+Kenya · Python · Systems · Robotics · Applied AI
