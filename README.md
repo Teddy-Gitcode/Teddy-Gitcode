@@ -2,32 +2,16 @@
 
 **I like problems that don't have obvious answers.**
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-teddylan.com-111111?style=for-the-badge&logo=googlechrome&logoColor=white)](https://teddylan.com/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-teddynova.com-111111?style=for-the-badge&logo=googlechrome&logoColor=white)](https://teddynova.com/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-teddytoo-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/teddytoo/)
 
-I'm a technical problem solver from Kenya, interested in what happens beneath the surface of software and systems.
+I'm driven by **understanding how complex technical systems work**, **diagnosing why they fail**, and **engineering solutions that perform in the real world**.
 
-My work spans corporate IT, networking, Python engineering, and scientific computing. I've spent time working through unfamiliar codebases, troubleshooting infrastructure, and figuring out why things behave the way they do.
+My background in corporate IT has given me hands-on experience **troubleshooting infrastructure**, investigating connectivity and system behaviour, and supporting interconnected systems. Through **Python development and scientific computing**, I've also explored how software can be used to analyse problems, automate tasks, and implement technical solutions.
 
-Now I'm taking that same approach deeper into **robotics and autonomous systems**: how machines perceive their environment, plan their movement, make decisions, and operate under real-world constraints.
+I'm now developing my expertise in **robotics and autonomous systems engineering**, focusing on **motion planning, navigation, control systems, and robot learning**. I'm particularly interested in **how algorithms translate into real behaviour**: how a robot plans a path, responds to obstacles, estimates its position, and navigates under physical and computational constraints.
 
-I don't want to just use technology. I want to understand it well enough to build things that work.
-
----
-
-## What I'm exploring
-
-**01 / Systems Engineering**
-Understanding how components interact, diagnosing failures, and tracing problems to their underlying causes.
-
-**02 / Algorithms & Autonomy**
-Path planning, motion control, navigation, and the mathematics that allow autonomous systems to move intelligently.
-
-**03 / Python & Scientific Computing**
-Turning ideas into implementations, analysing behaviour, running experiments, and measuring results.
-
-**04 / Applied AI**
-Exploring machine learning beyond model training, including inference, performance constraints, and intelligent systems that interact with the physical world.
+I approach engineering through **investigation, experimentation, and measurable results**. My goal is to build a **deep understanding of autonomous systems** and develop solutions that are **reliable, efficient, and useful beyond a simulation or proof of concept**.
 
 ---
 
@@ -47,16 +31,6 @@ Exploring machine learning beyond model training, including inference, performan
 - **SnapCrop** — Exploring machine learning applications for crop and animal disease detection.
 - **PDF-to-Excel** — Building a Python utility to turn invoice PDFs into structured spreadsheet data.
 - **IT systems & infrastructure** — Supporting enterprise systems, networking, connectivity, and technical operations in a multi-site environment.
-
----
-
-## The direction
-
-I'm working toward robotics and autonomous systems engineering, starting with the foundations: Linux, algorithms, mathematics, simulation, and control.
-
-The goal is to build systems, measure how they behave, understand where they fail, and improve them through evidence rather than guesswork.
-
-*One problem at a time. One experiment at a time. One working implementation at a time.*
 
 ---
 
