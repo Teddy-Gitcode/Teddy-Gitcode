@@ -2,7 +2,7 @@
 
 **I like problems that don't have obvious answers.**
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-teddynova.com-111111?style=for-the-badge&logo=googlechrome&logoColor=white)](https://teddynova.com/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-teddynova.com-111111?style=for-the-badge&logo=googlechrome&logoColor=white)](https://teddyk.me/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-teddytoo-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/teddytoo/)
 
 I'm driven by **understanding how complex technical systems work**, **diagnosing why they fail**, and **engineering solutions that perform in the real world**.
